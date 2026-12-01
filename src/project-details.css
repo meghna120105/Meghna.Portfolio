@@ -1,0 +1,10 @@
+.project-links .detail-button{font:9px var(--mono);padding:9px 10px}
+.detail-button:focus-visible,.project-links a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.project-detail-list{margin:0;padding-left:18px;color:#c8c1b8;font-size:11px;line-height:1.8}
+.project-detail-list li{padding:3px 0 5px 3px}
+.project-detail-list li::marker{color:var(--orange)}
+.detail-links a{padding:10px 12px;border:1px solid #60402c;color:#f2ded0;font:10px var(--mono);transition:background .2s,border-color .2s,color .2s}
+.detail-links a:hover{border-color:var(--orange);background:#21150e;color:#ffb07c}
+.detail-button{white-space:nowrap}
+@media(max-width:420px){.project-links{gap:9px}.project-links .detail-button{width:100%;justify-content:center}.chat-launcher-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.detail-links a{transition:none}}
