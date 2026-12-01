@@ -7,7 +7,8 @@ const projectDetails = [
       { title: 'Features', items: ['Three role-based portals for multiple users', 'PDF syllabus ingestion with LLM and offline NLP extraction', 'Secure login and a nine-table SQLite database', 'Spaced repetition and automatic rescheduling of missed tasks', 'PDF, CSV and iCal exports', 'Automated tests'] },
       { title: 'Implementation', body: 'Built with Python and Streamlit, using SQLite for persistent application data. The planner combines LLM assistance with offline NLP extraction.' }
     ],
-    tech: ['Python', 'Streamlit', 'SQLite', 'LLMs', 'PDF processing', 'Offline NLP']
+    tech: ['Python', 'Streamlit', 'SQLite', 'LLMs', 'PDF processing', 'Offline NLP'],
+    links: [['Live demo', 'https://studyflowgenai.streamlit.app/']]
   },
   {
     title: 'AI Revenue Recovery Agent',
